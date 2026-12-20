@@ -10,7 +10,7 @@
 ## Phase 1: Foundation, Schema & Printify Catalog Mapping
 *Lock in repo structure, `instructions.json` validation, deterministic semantic SKU generation (`<=32` chars), and Printify Gildan 64000 catalog/variant mapping.*
 
-- [ ] **Task 1.1:** Initialize Node.js repo (`tcc-listing-pipeline`), `.env` template, and `_Queue/`, `_Processed/`, `_Failed/` folders.
+- [X] **Task 1.1:** Initialize Node.js repo (`tcc-listing-pipeline`), `.env` template, and `_Queue/`, `_Processed/`, `_Failed/` folders.
 - [ ] **Task 1.2:** Create `instructions.json` template and `instructions.schema.json` with `ajv` validation (enforcing `seo_brief`, dark/light ink routing, `color_groups`, and `2xl_upcharge_usd`).
 - [ ] **Task 1.3:** Build `buildSku()` utility (`[COL]-[SLUG]-[STY]-[CLR]-[SZ]`) and Vitest unit tests (enforcing 32-char max and `<=400` Etsy variant cap).
 - [ ] **Task 1.4:** Build Printify catalog sync script to generate `printify_catalog_map.json` (Gildan 64000 `blueprint_id`, `print_provider_id`, color/size `variant_id`s, and front-pocket coordinates ported from `#2954`).
